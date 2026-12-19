@@ -1,0 +1,102 @@
+{
+  "sample_sizes": {
+    "train": 139455,
+    "test": 38461,
+    "n_features": 31
+  },
+  "true_cate_test_mean_pp": 3.597,
+  "semisynthetic_rct": {
+    "propensity_baseline": {
+      "pehe": null,
+      "cate_corr": -0.2978,
+      "qini_coeff": -0.00043,
+      "auuc": 0.01758,
+      "top20_true_cate_pp": 1.47
+    },
+    "s_learner": {
+      "pehe": 0.01762,
+      "cate_corr": 0.8381,
+      "qini_coeff": 0.00818,
+      "auuc": 0.02618,
+      "top20_true_cate_pp": 6.93
+    },
+    "t_learner": {
+      "pehe": 0.04228,
+      "cate_corr": 0.5909,
+      "qini_coeff": 0.006,
+      "auuc": 0.02401,
+      "top20_true_cate_pp": 6.133
+    },
+    "x_learner": {
+      "pehe": 0.02493,
+      "cate_corr": 0.7899,
+      "qini_coeff": 0.00809,
+      "auuc": 0.02609,
+      "top20_true_cate_pp": 6.811
+    },
+    "dr_learner": {
+      "pehe": 0.0419,
+      "cate_corr": 0.6361,
+      "qini_coeff": 0.00717,
+      "auuc": 0.02518,
+      "top20_true_cate_pp": 6.371
+    }
+  },
+  "semisynthetic_confounded": {
+    "propensity_baseline": {
+      "pehe": null,
+      "cate_corr": -0.302,
+      "qini_coeff": 0.00305,
+      "auuc": 0.03327,
+      "top20_true_cate_pp": 1.451
+    },
+    "s_learner": {
+      "pehe": 0.01789,
+      "cate_corr": 0.8247,
+      "qini_coeff": 0.00187,
+      "auuc": 0.0321,
+      "top20_true_cate_pp": 6.919
+    },
+    "t_learner": {
+      "pehe": 0.04322,
+      "cate_corr": 0.5578,
+      "qini_coeff": 0.00445,
+      "auuc": 0.03468,
+      "top20_true_cate_pp": 5.965
+    },
+    "x_learner": {
+      "pehe": 0.0277,
+      "cate_corr": 0.7486,
+      "qini_coeff": 0.00123,
+      "auuc": 0.03145,
+      "top20_true_cate_pp": 6.623
+    },
+    "dr_learner": {
+      "pehe": 0.04461,
+      "cate_corr": 0.5735,
+      "qini_coeff": 0.00361,
+      "auuc": 0.03384,
+      "top20_true_cate_pp": 6.106
+    }
+  },
+  "observational_diagnostic": {
+    "quasi_treatment": "f_price_vs_category_median < 0.85 (below-median price exposure)",
+    "treated_share_test": 0.3296,
+    "common_support_05_95": 1.0,
+    "smd_before_ipw": {
+      "f_has_cart": 0.107,
+      "f_n_events": 0.0141,
+      "f_prior_sessions": 0.0374,
+      "f_prior_conversion_rate": 0.0308
+    },
+    "smd_after_ipw": {
+      "f_has_cart": 0.0272,
+      "f_n_events": 0.0025,
+      "f_prior_sessions": 0.0154,
+      "f_prior_conversion_rate": 0.0131
+    },
+    "naive_diff_pp": 2.266,
+    "aipw_ate_pp": 0.965,
+    "caveat": "Observational diagnostic only \u2014 unmeasured confounders (product quality, brand demand, intent to buy accessories vs phones) violate strong ignorability; do not treat AIPW estimate as causal without randomization."
+  }
+}

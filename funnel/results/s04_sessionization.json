@@ -1,0 +1,96 @@
+{
+  "chosen_threshold_minutes": 30,
+  "gap_percentiles_seconds": {
+    "p50": 42.0,
+    "p75": 123.0,
+    "p90": 23375.0,
+    "p95": 240373.0,
+    "p99": 1392920.4099999964,
+    "p99.9": 3356530.682000011
+  },
+  "fraction_of_gaps_over": {
+    "over_10min": 0.1453753045788781,
+    "over_15min": 0.13775699695809,
+    "over_30min": 0.1287118590435481,
+    "over_45min": 0.1243295050714143,
+    "over_60min": 0.12135430982584246,
+    "over_120min": 0.11397422545837912
+  },
+  "sensitivity": [
+    {
+      "threshold_minutes": 10.0,
+      "sessions": 20495962.0,
+      "sessions_per_user": 3.8550526845010835,
+      "median_events": 3.0,
+      "pct_single_event": 0.30828282175776867,
+      "median_duration_min": 1.4833333333333334,
+      "mean_duration_min": 4.48941786761054,
+      "session_conversion_rate": 0.06504461708115969,
+      "cvr_vs_chosen_pp": -0.37591942109169857
+    },
+    {
+      "threshold_minutes": 15.0,
+      "sessions": 19700499.0,
+      "sessions_per_user": 3.70543532213618,
+      "median_events": 3.0,
+      "pct_single_event": 0.302274932223798,
+      "median_duration_min": 1.6,
+      "mean_duration_min": 5.162669042883973,
+      "session_conversion_rate": 0.06679252134679431,
+      "cvr_vs_chosen_pp": -0.20112899452823657
+    },
+    {
+      "threshold_minutes": 30.0,
+      "sessions": 18756054.0,
+      "sessions_per_user": 3.527796173868164,
+      "median_events": 3.0,
+      "pct_single_event": 0.2952882306694148,
+      "median_duration_min": 1.7333333333333334,
+      "mean_duration_min": 6.493028688230478,
+      "session_conversion_rate": 0.06880381129207667,
+      "cvr_vs_chosen_pp": 0.0
+    },
+    {
+      "threshold_minutes": 45.0,
+      "sessions": 18298472.0,
+      "sessions_per_user": 3.44173030794397,
+      "median_events": 3.0,
+      "pct_single_event": 0.2918219073155398,
+      "median_duration_min": 1.8166666666666667,
+      "mean_duration_min": 7.578453722802648,
+      "session_conversion_rate": 0.06976101611107201,
+      "cvr_vs_chosen_pp": 0.0957204818995333
+    },
+    {
+      "threshold_minutes": 60.0,
+      "sessions": 17987818.0,
+      "sessions_per_user": 3.383299894350746,
+      "median_events": 3.0,
+      "pct_single_event": 0.2893716180583993,
+      "median_duration_min": 1.8666666666666667,
+      "mean_duration_min": 8.609626693836166,
+      "session_conversion_rate": 0.07040753914677145,
+      "cvr_vs_chosen_pp": 0.16037278546947725
+    },
+    {
+      "threshold_minutes": 120.0,
+      "sessions": 17217229.0,
+      "sessions_per_user": 3.2383610428297973,
+      "median_events": 3.0,
+      "pct_single_event": 0.2832677662590188,
+      "median_duration_min": 2.0166666666666666,
+      "mean_duration_min": 12.889441474583396,
+      "session_conversion_rate": 0.07201879001551295,
+      "cvr_vs_chosen_pp": 0.32149787234362764
+    }
+  ],
+  "cvr_swing_pp_across_grid": 0.6974172934353262,
+  "vendor": {
+    "rebuilt_sessions": 18756050,
+    "vendor_sessions": 23005062,
+    "mean_rebuilt_per_vendor": 1.021656494557589,
+    "pct_vendor_sessions_split": 0.017715405418164056,
+    "max_rebuilt_per_vendor": 84.0
+  },
+  "ground_truth": null
+}

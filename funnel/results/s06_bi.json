@@ -1,0 +1,14 @@
+{
+  "tables": {
+    "agg_daily_metrics": 61,
+    "fct_funnel_by_category": 14,
+    "fct_cohort_retention_weekly": 117,
+    "audit_row_reconciliation": 1,
+    "bi_weekly_metrics": 9,
+    "bi_top_products": 500,
+    "bi_hourly_pattern": 168,
+    "bi_new_vs_returning": 122
+  },
+  "total_rows": 992,
+  "export_dir": "dashboards\\exports"
+}

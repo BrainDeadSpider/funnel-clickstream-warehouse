@@ -1,0 +1,20 @@
+funnel:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Single quotes, not double: YAML processes escape sequences inside double
+      # quotes, so a Windows path like C:\Users\... dies on the invalid \U escape.
+      path: '{{ env_var("FUNNEL_DB") }}'
+      threads: '{{ env_var("FUNNEL_THREADS", "4") | int }}'
+      # NOTE: the `settings:` block below is applied by dbt-duckdb on connect,
+      # but it is NOT reliable across adapter versions — on dbt-duckdb 1.11 it was
+      # silently ignored and DuckDB fell back to 80% of available RAM. The
+      # authoritative limits are the SET statements in dbt_project.yml's
+      # +pre-hook, which run inside the session that executes each model.
+      settings:
+        memory_limit: '{{ env_var("FUNNEL_MEM", "8GB") }}'
+        preserve_insertion_order: false
+        # temp_directory is deliberately NOT set here: DuckDB refuses to change it
+        # once a spill has occurred, and its default (<database>.tmp, beside the
+        # .duckdb file) is already the correct place.

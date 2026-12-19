@@ -1,0 +1,38 @@
+# Metabase + Postgres for the FUNNEL dashboard.
+#
+# Postgres, not a DuckDB driver: Metabase ships a first-class Postgres driver,
+# while DuckDB support is a community plugin that breaks across versions. The BI
+# layer is only ~1k rows of pre-aggregated marts, so the storage engine is
+# irrelevant — what matters is that the dashboard never scans the fact table.
+#
+#   docker compose up -d
+#   export BI_POSTGRES_URL=postgresql+psycopg2://funnel:funnel@localhost:5433/funnel
+#   python -m pipeline.s06_export_bi
+#   open http://localhost:3000
+
+services:
+  bi-postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: funnel
+      POSTGRES_PASSWORD: funnel
+      POSTGRES_DB: funnel
+    ports: ["5433:5432"]
+    volumes: ["bi_pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U funnel"]
+      interval: 5s
+      retries: 10
+
+  metabase:
+    image: metabase/metabase:latest
+    ports: ["3000:3000"]
+    environment:
+      MB_DB_TYPE: h2
+      JAVA_TIMEZONE: UTC
+    depends_on:
+      bi-postgres:
+        condition: service_healthy
+
+volumes:
+  bi_pgdata:

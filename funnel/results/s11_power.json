@@ -1,0 +1,93 @@
+{
+  "alpha": 0.05,
+  "power": 0.8,
+  "session_cvr": 0.0645969859016213,
+  "sessions_per_user": 2.965189766394118,
+  "n_users_observed": 3696097,
+  "V1_clustered": 0.06295225255362764,
+  "V1_naive": 0.020377857767776928,
+  "design_effect": 3.0892478135347816,
+  "median_daily_active_users": 230460.0,
+  "sample_size_table": [
+    {
+      "relative_lift": 0.01,
+      "absolute_lift_pp": 0.0645969859016213,
+      "users_per_arm_clustered": 2368233.0429146807,
+      "users_per_arm_naive": 766605.0721275412,
+      "underestimate_factor": 3.0892478135347825,
+      "days_at_current_traffic": 20.55222635524326
+    },
+    {
+      "relative_lift": 0.02,
+      "absolute_lift_pp": 0.1291939718032426,
+      "users_per_arm_clustered": 592058.2607286702,
+      "users_per_arm_naive": 191651.2680318853,
+      "underestimate_factor": 3.0892478135347825,
+      "days_at_current_traffic": 5.138056588810815
+    },
+    {
+      "relative_lift": 0.03,
+      "absolute_lift_pp": 0.1937909577048639,
+      "users_per_arm_clustered": 263137.00476829795,
+      "users_per_arm_naive": 85178.34134750461,
+      "underestimate_factor": 3.089247813534782,
+      "days_at_current_traffic": 2.2835807061381406
+    },
+    {
+      "relative_lift": 0.05,
+      "absolute_lift_pp": 0.32298492950810653,
+      "users_per_arm_clustered": 94729.32171658722,
+      "users_per_arm_naive": 30664.202885101648,
+      "underestimate_factor": 3.089247813534782,
+      "days_at_current_traffic": 0.8220890542097302
+    },
+    {
+      "relative_lift": 0.1,
+      "absolute_lift_pp": 0.6459698590162131,
+      "users_per_arm_clustered": 23682.330429146805,
+      "users_per_arm_naive": 7666.050721275412,
+      "underestimate_factor": 3.089247813534782,
+      "days_at_current_traffic": 0.20552226355243255
+    },
+    {
+      "relative_lift": 0.2,
+      "absolute_lift_pp": 1.2919397180324261,
+      "users_per_arm_clustered": 5920.582607286701,
+      "users_per_arm_naive": 1916.512680318853,
+      "underestimate_factor": 3.089247813534782,
+      "days_at_current_traffic": 0.05138056588810814
+    }
+  ],
+  "fixed_duration_mde": [
+    {
+      "days": 3,
+      "users_per_arm": 345690.0,
+      "mde_abs_pp": 0.16907564938445716,
+      "mde_relative": 0.02617392236256236
+    },
+    {
+      "days": 7,
+      "users_per_arm": 806610.0,
+      "mde_abs_pp": 0.11068599449686979,
+      "mde_relative": 0.017134854351477057
+    },
+    {
+      "days": 14,
+      "users_per_arm": 1613220.0,
+      "mde_abs_pp": 0.0782668172911135,
+      "mde_relative": 0.012116171706573248
+    },
+    {
+      "days": 21,
+      "users_per_arm": 2419830.0,
+      "mde_abs_pp": 0.06390458871828922,
+      "mde_relative": 0.00989281277235031
+    },
+    {
+      "days": 28,
+      "users_per_arm": 3226440.0,
+      "mde_abs_pp": 0.055342997248434896,
+      "mde_relative": 0.008567427175738529
+    }
+  ]
+}

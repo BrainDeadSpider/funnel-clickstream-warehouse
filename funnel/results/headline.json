@@ -1,0 +1,23 @@
+{
+  "raw_events": 109950743,
+  "dbt_models": 14,
+  "dbt_tests": 50,
+  "sessions": 18756054,
+  "session_cvr": 0.06880381129207667,
+  "aa_replications": 1000,
+  "fpr_naive": 0.281,
+  "fpr_delta": 0.054,
+  "srm_sessions": 0.484,
+  "srm_users": 0.054,
+  "design_effect": 3.0892478135347816,
+  "cuped_reduction": 0.16088414890235747,
+  "pr_auc": 0.4012806055496071,
+  "base_rate": 0.07722696624858637,
+  "pr_auc_over_base": 5.196120280808681,
+  "ece_raw": 0.00670091753265529,
+  "ece_calibrated": 0.04350940261875967,
+  "lift_top5": 6.623819047203851,
+  "recall_top5": 0.33119141080102527,
+  "ablation_no_history": -0.12364390013397475,
+  "ablation_no_cart": -0.0010879662705721715
+}

@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: raw
+    description: >
+      Immutable landing zone written by pipeline/s01_load_raw.py. No cleaning
+      happens here on purpose — every drop and every cast is visible in staging
+      so "how many rows did you throw away, and why?" has a numeric answer.
+    schema: main
+    tables:
+      - name: raw_events
+        description: "REES46 multi-category-store clickstream, as shipped."
+        columns:
+          - name: event_time
+            tests: [not_null]
+          - name: event_type
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['view', 'cart', 'remove_from_cart', 'purchase']
+          - name: user_id
+            tests: [not_null]
+          - name: product_id
+            tests: [not_null]

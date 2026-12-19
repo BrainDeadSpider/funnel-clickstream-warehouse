@@ -1,0 +1,104 @@
+version: 2
+
+models:
+
+  - name: fct_events
+    description: "Event grain, session-stamped. The base table for ad-hoc SQL."
+    columns:
+      - name: session_key
+        tests: [not_null]
+      - name: event_type
+        tests:
+          - accepted_values: {values: ['view','cart','remove_from_cart','purchase']}
+      - name: session_event_seq
+        tests: [not_null]
+
+  - name: fct_sessions
+    description: >
+      Session grain, rebuilt with a {{ var('inactivity_seconds') }}-second
+      inactivity rule rather than the vendor's user_session. `converted` is the
+      primary experiment metric's numerator.
+    columns:
+      - name: session_key
+        tests: [not_null, unique]
+      - name: user_id
+        tests: [not_null]
+      - name: n_events
+        tests: [not_null]
+      - name: session_start
+        tests: [not_null]
+
+  - name: fct_session_product
+    description: "Session x product. Carries the ORDERED funnel as well as the loose one."
+    columns:
+      - name: session_key
+        tests:
+          - not_null
+          - relationships: {to: ref('fct_sessions'), field: session_key}
+
+  - name: fct_user_product_journey
+    description: "User x product across the whole window; quantifies cross-session purchase journeys."
+
+  - name: dim_product
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
+
+  - name: agg_daily_metrics
+    description: "Day grain. The only table the BI dashboard reads for trends."
+    columns:
+      - name: metric_date
+        tests: [not_null, unique]
+      - name: sessions
+        tests: [not_null]
+
+  - name: fct_cohort_retention_weekly
+    description: >
+      Truncation-aware weekly retention triangle. Cells the observation window
+      could not observe are NULL, never 0.
+    columns:
+      - name: cohort_week
+        tests: [not_null]
+      - name: week_offset
+        tests: [not_null]
+
+  - name: fct_funnel_by_category
+    columns:
+      - name: category_l1
+        tests: [not_null, unique]
+
+  - name: audit_row_reconciliation
+    description: "Raw -> staging row accounting by drop reason. Must always sum back."
+
+  - name: dim_category_price_train
+    description: "Category price reference computed on the training window ONLY (leakage control)."
+    columns:
+      - name: category_id
+        tests: [not_null, unique]
+
+  - name: mart_experiment_units
+    description: >
+      One row per randomisation unit (user): pre-period covariates + experiment
+      -period outcomes. Consumed by the A/A harness, power calc and CUPED.
+    columns:
+      - name: user_id
+        tests: [not_null, unique]
+      - name: exp_sessions
+        tests: [not_null]
+
+  - name: mart_ml_session_features
+    description: >
+      Early-session purchase-propensity training table. Features come strictly
+      from before `cutoff_at`; the label comes strictly from after it. Two
+      singular tests enforce that.
+    columns:
+      - name: session_key
+        tests: [not_null, unique]
+      - name: label_purchase_after_cutoff
+        tests: [not_null]
+      - name: split
+        tests:
+          - not_null
+          - accepted_values: {values: ['train','valid','test']}
+      - name: cutoff_at
+        tests: [not_null]

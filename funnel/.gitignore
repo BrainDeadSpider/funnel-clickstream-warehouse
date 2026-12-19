@@ -1,0 +1,14 @@
+data/raw/*
+!data/raw/.gitkeep
+data/*.duckdb
+data/duckdb_tmp/
+dbt/funnel_dbt/target/
+dbt/funnel_dbt/logs/
+dbt/funnel_dbt/dbt_packages/
+logs/
+results/predictions.parquet
+dashboards/exports/*.parquet
+__pycache__/
+*.pyc
+.DS_Store
+.env

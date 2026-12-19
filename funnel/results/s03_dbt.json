@@ -1,0 +1,19 @@
+{
+  "row_counts": {
+    "agg_daily_metrics": 61,
+    "audit_row_reconciliation": 1,
+    "dim_category_price_train": 643,
+    "dim_product": 206876,
+    "fct_cohort_retention_weekly": 117,
+    "fct_events": 109806540,
+    "fct_funnel_by_category": 14,
+    "fct_session_product": 68007535,
+    "fct_sessions": 18756054,
+    "fct_user_product_journey": 56371590,
+    "int_events_sessionized": 109806518,
+    "int_user_session_history": 18756054,
+    "mart_experiment_units": 3696097,
+    "mart_ml_session_features": 11238013
+  },
+  "n_dbt_tests": 50
+}

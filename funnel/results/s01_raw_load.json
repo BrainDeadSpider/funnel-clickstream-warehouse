@@ -1,0 +1,15 @@
+{
+  "mode": "real",
+  "files": [
+    "2019-Nov.csv",
+    "2019-Oct.csv"
+  ],
+  "raw_rows": 109950743,
+  "min_event_time": "2019-10-01 00:00:00",
+  "max_event_time": "2019-11-30 23:59:59",
+  "event_type_counts": {
+    "view": 104335509,
+    "cart": 3955446,
+    "purchase": 1659788
+  }
+}

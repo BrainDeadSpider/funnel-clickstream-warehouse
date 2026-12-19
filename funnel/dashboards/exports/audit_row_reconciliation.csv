@@ -1,0 +1,2 @@
+raw_rows,dropped_exact_duplicate,dropped_bad_event_type,dropped_missing_key,dropped_negative_price,dropped_outside_window,staged_rows,expected_staged_rows,pct_dropped
+109950743,144225,0,0,0,0,109806518,109806518,0.0013117237416030922

@@ -1,0 +1,163 @@
+{
+  "n_users": 3696097,
+  "replications": 1000,
+  "alpha": 0.05,
+  "k_looks": 5,
+  "cut_dates": [
+    "2019-11-06",
+    "2019-11-12",
+    "2019-11-18",
+    "2019-11-24",
+    "2019-11-30"
+  ],
+  "info_fractions": [
+    0.1648,
+    0.352,
+    0.6492,
+    0.8263,
+    1.0
+  ],
+  "active_users_per_look": [
+    1084994,
+    1917253,
+    2648385,
+    3231034,
+    3696097
+  ],
+  "obrien_fleming_boundaries": [
+    4.9069,
+    3.3404,
+    2.4388,
+    2.2283,
+    2.0768
+  ],
+  "obrien_fleming_cum_alpha": [
+    0.0,
+    0.00095,
+    0.01499,
+    0.03107,
+    0.05
+  ],
+  "pocock_boundaries": [
+    2.5108,
+    2.4558,
+    2.3264,
+    2.3929,
+    2.4019
+  ],
+  "pocock_cum_alpha": [
+    0.01246,
+    0.02365,
+    0.03747,
+    0.04418,
+    0.05
+  ],
+  "aa_validation": {
+    "fixed_final_look_only": {
+      "fpr": 0.047,
+      "fpr_ci": [
+        0.0355,
+        0.0619
+      ],
+      "per_look_rejection_rate": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.047
+      ]
+    },
+    "naive_peeking_5_looks": {
+      "fpr": 0.123,
+      "fpr_ci": [
+        0.1041,
+        0.1448
+      ],
+      "per_look_rejection_rate": [
+        0.042,
+        0.036,
+        0.021,
+        0.013,
+        0.011
+      ]
+    },
+    "pocock_alpha_spending": {
+      "fpr": 0.045,
+      "fpr_ci": [
+        0.0338,
+        0.0597
+      ],
+      "per_look_rejection_rate": [
+        0.01,
+        0.01,
+        0.015,
+        0.002,
+        0.008
+      ]
+    },
+    "obrien_fleming_alpha_spending": {
+      "fpr": 0.039,
+      "fpr_ci": [
+        0.0287,
+        0.0529
+      ],
+      "per_look_rejection_rate": [
+        0.0,
+        0.001,
+        0.015,
+        0.011,
+        0.012
+      ]
+    }
+  },
+  "power_early_stopping": [
+    {
+      "relative_lift": 0.005,
+      "fixed_final_power": 0.228,
+      "fixed_final_avg_info_used": 1.0,
+      "fixed_final_avg_stop_day": 30.0,
+      "obrien_fleming_power": 0.212,
+      "obrien_fleming_avg_info_used": 0.9518,
+      "obrien_fleming_avg_stop_day": 28.4,
+      "pocock_power": 0.184,
+      "pocock_avg_info_used": 0.9159,
+      "pocock_avg_stop_day": 27.4
+    },
+    {
+      "relative_lift": 0.01,
+      "fixed_final_power": 0.709,
+      "fixed_final_avg_info_used": 1.0,
+      "fixed_final_avg_stop_day": 30.0,
+      "obrien_fleming_power": 0.702,
+      "obrien_fleming_avg_info_used": 0.7953,
+      "obrien_fleming_avg_stop_day": 23.2,
+      "pocock_power": 0.639,
+      "pocock_avg_info_used": 0.7092,
+      "pocock_avg_stop_day": 21.1
+    },
+    {
+      "relative_lift": 0.02,
+      "fixed_final_power": 0.998,
+      "fixed_final_avg_info_used": 1.0,
+      "fixed_final_avg_stop_day": 30.0,
+      "obrien_fleming_power": 0.998,
+      "obrien_fleming_avg_info_used": 0.5092,
+      "obrien_fleming_avg_stop_day": 15.2,
+      "pocock_power": 0.998,
+      "pocock_avg_info_used": 0.311,
+      "pocock_avg_stop_day": 10.0
+    },
+    {
+      "relative_lift": 0.05,
+      "fixed_final_power": 1.0,
+      "fixed_final_avg_info_used": 1.0,
+      "fixed_final_avg_stop_day": 30.0,
+      "obrien_fleming_power": 1.0,
+      "obrien_fleming_avg_info_used": 0.1734,
+      "obrien_fleming_avg_stop_day": 6.3,
+      "pocock_power": 1.0,
+      "pocock_avg_info_used": 0.1648,
+      "pocock_avg_stop_day": 6.0
+    }
+  ]
+}

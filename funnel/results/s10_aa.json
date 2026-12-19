@@ -1,0 +1,25 @@
+{
+  "n_users": 3696097,
+  "n_sessions": 10959629,
+  "session_cvr": 0.0645969859016213,
+  "replications": 1000,
+  "alpha": 0.05,
+  "fpr_naive": 0.281,
+  "fpr_naive_ci": [
+    0.2533197059785659,
+    0.30997601428736204
+  ],
+  "fpr_delta": 0.054,
+  "fpr_delta_ci": [
+    0.04082335112563071,
+    0.06987400557706734
+  ],
+  "mean_se_ratio_delta_over_naive": 1.7576211983550223,
+  "srm_false_alarm_users": 0.054,
+  "srm_false_alarm_sessions": 0.484,
+  "broken_randomiser_srm_detection_rate": 1.0,
+  "mean_sessions_per_user": 2.965189766394118,
+  "share_users_multi_session": 0.5009576317937543,
+  "aa_effect_mean_pp": 0.0008293648673070877,
+  "aa_effect_sd_pp": 0.02667484721324555
+}

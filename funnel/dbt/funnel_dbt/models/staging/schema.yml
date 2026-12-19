@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_events
+    description: >
+      Cleaned event stream. One row per (user, timestamp, event_type, product).
+      Zero-price and missing-category rows are KEPT and flagged, not dropped —
+      they are real traffic and dropping them would quietly bias engagement
+      metrics while only AOV actually needs them excluded.
+    columns:
+      - name: event_time
+        tests: [not_null]
+      - name: event_type
+        tests:
+          - not_null
+          - accepted_values: {values: ['view','cart','remove_from_cart','purchase']}
+      - name: user_id
+        tests: [not_null]
+      - name: product_id
+        tests: [not_null]
+      - name: price
+        tests: [not_null]
+      - name: category_l1
+        description: "Top level of the exploded category_code taxonomy; null for the ~1/3 of rows with no category."

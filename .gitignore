@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments & secrets
+.env
+.envrc
+.venv/
+.venv*/
+funnel/.venv*/
+env/
+venv/
+ENV/
+
+# Datasets & large local artifacts — never commit raw CSVs or DuckDB files
+/data/
+funnel/data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.tar.gz
+*.zip
+funnel/dbt/funnel_dbt/target/
+funnel/dbt/funnel_dbt/logs/
+funnel/dbt/funnel_dbt/dbt_packages/
+**/.user.yml
+
+# Local study/interview notes (kept on disk, excluded from public repo)
+PLAYBOOK_A_TO_Z.md
+interview_defense.md
+*_Interview_*.pdf
+funnel/docs/PLAYBOOK_A_TO_Z.md
+funnel/docs/interview_defense.md
+funnel/RUNBOOK.md

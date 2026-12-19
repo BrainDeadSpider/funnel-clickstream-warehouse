@@ -1,0 +1,184 @@
+{
+  "headline_model": "xgboost",
+  "calibrated_model": "xgboost_calibrated",
+  "metrics": [
+    {
+      "model": "base_rate",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.07722696624858637,
+      "pr_auc_over_base_rate": 1.0,
+      "roc_auc": 0.5,
+      "brier": 0.07161126405073803,
+      "ece": 0.018662853964814048,
+      "mean_predicted": 0.05856411228377233,
+      "pr_auc_ex_blackfriday": 0.0876310617548491,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "rule_has_cart",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.21280901857935597,
+      "pr_auc_over_base_rate": 2.7556309527211478,
+      "roc_auc": 0.7047891219039041,
+      "brier": 0.062104155034751994,
+      "ece": 0.001382477266934036,
+      "mean_predicted": 0.07588076936187094,
+      "pr_auc_ex_blackfriday": 0.21915590772964252,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "logistic",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.34795196605584466,
+      "pr_auc_over_base_rate": 4.505576004835149,
+      "roc_auc": 0.8123973671747798,
+      "brier": 0.05978779687680669,
+      "ece": 0.007541683609687508,
+      "mean_predicted": 0.07068054627368994,
+      "pr_auc_ex_blackfriday": 0.3453993981354304,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "logistic_calibrated",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.34320773126599247,
+      "pr_auc_over_base_rate": 4.444143644866728,
+      "roc_auc": 0.8122874198975094,
+      "brier": 0.0657630632577517,
+      "ece": 0.04366420485682784,
+      "mean_predicted": 0.033562761391758525,
+      "pr_auc_ex_blackfriday": 0.3409614891887666,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "xgboost",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.4012806055496071,
+      "pr_auc_over_base_rate": 5.196120280808681,
+      "roc_auc": 0.8315550125132903,
+      "brier": 0.056970852867547765,
+      "ece": 0.00670091753265529,
+      "mean_predicted": 0.0707178390685706,
+      "pr_auc_ex_blackfriday": 0.39555461738983627,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "xgboost_calibrated",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.397282329523999,
+      "pr_auc_over_base_rate": 5.144347225102491,
+      "roc_auc": 0.8314747038066486,
+      "brier": 0.06409335108945026,
+      "ece": 0.04350940261875967,
+      "mean_predicted": 0.033717563629826704,
+      "pr_auc_ex_blackfriday": 0.39179085330399893,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "xgb_no_cart_feature",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.40084402578573436,
+      "pr_auc_over_base_rate": 5.190467077205325,
+      "roc_auc": 0.8307429183876252,
+      "brier": 0.057008815948414907,
+      "ece": 0.006736802133344695,
+      "mean_predicted": 0.07090451070569177,
+      "pr_auc_ex_blackfriday": 0.3949347931660794,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "xgb_no_user_history",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.3516647064313306,
+      "pr_auc_over_base_rate": 4.553651703724252,
+      "roc_auc": 0.8077706341875135,
+      "brier": 0.05907618456788424,
+      "ece": 0.006059248826207319,
+      "mean_predicted": 0.07387131844859603,
+      "pr_auc_ex_blackfriday": 0.35752172700135465,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    },
+    {
+      "model": "xgb_in_session_only",
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "pr_auc": 0.34415113694447685,
+      "pr_auc_over_base_rate": 4.456359658576858,
+      "roc_auc": 0.795446866112155,
+      "brier": 0.059403496443232603,
+      "ece": 0.005442168223893178,
+      "mean_predicted": 0.07314602317395186,
+      "pr_auc_ex_blackfriday": 0.34943886902218285,
+      "base_rate_ex_blackfriday": 0.0876310617548491
+    }
+  ],
+  "lift_table": [
+    {
+      "top_k_pct": 1,
+      "n_targeted": 28897,
+      "purchases_captured": 20438,
+      "precision": 0.7072706509326228,
+      "recall": 0.0915828717893567,
+      "lift_vs_random": 9.15833788751956
+    },
+    {
+      "top_k_pct": 5,
+      "n_targeted": 144486,
+      "purchases_captured": 73910,
+      "precision": 0.5115374499951553,
+      "recall": 0.33119141080102527,
+      "lift_vs_random": 6.623819047203851
+    },
+    {
+      "top_k_pct": 10,
+      "n_targeted": 288972,
+      "purchases_captured": 112785,
+      "precision": 0.3902973298451061,
+      "recall": 0.5053906544066247,
+      "lift_vs_random": 5.0538995483621045
+    },
+    {
+      "top_k_pct": 20,
+      "n_targeted": 577943,
+      "purchases_captured": 148938,
+      "precision": 0.2577036143702753,
+      "recall": 0.6673925902027209,
+      "lift_vs_random": 3.336964105785944
+    }
+  ],
+  "ablations": {
+    "xgb_no_cart_feature": {
+      "label": "drop f_has_cart",
+      "pr_auc": 0.40084402578573436,
+      "pct_change_vs_full": -0.0010879662705721715
+    },
+    "xgb_no_user_history": {
+      "label": "drop prior-user history",
+      "pr_auc": 0.3516647064313306,
+      "pct_change_vs_full": -0.12364390013397475
+    },
+    "xgb_in_session_only": {
+      "label": "in-session signals only",
+      "pr_auc": 0.34415113694447685,
+      "pct_change_vs_full": -0.14236787877371704
+    }
+  },
+  "blackfriday_pr_auc_gap": -0.005725988159770823
+}

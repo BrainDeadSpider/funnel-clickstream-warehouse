@@ -1,0 +1,239 @@
+{
+  "session_funnel": {
+    "sessions": 18756054.0,
+    "cart_sessions": 2042858.0,
+    "converting_sessions": 1290488.0,
+    "converting_sessions_via_cart": 877496.0,
+    "purchase_no_cart_sessions": 412992.0,
+    "gmv": 505126293.43996936,
+    "mean_duration_s": 389.58172129382865,
+    "median_events": 3.0,
+    "cart_rate": 0.10891725946193159,
+    "cart_to_purchase": 0.4295433162755316,
+    "purchases_per_cart_session": 0.6317071475354625,
+    "share_conversions_without_cart": 0.32002777243957325,
+    "session_cvr": 0.06880381129207667
+  },
+  "ordered_funnel": {
+    "pairs": 68007535.0,
+    "viewed": 67991807.0,
+    "carted": 2533865.0,
+    "purchased": 1503551.0,
+    "ordered_view_cart": 2507935.0,
+    "ordered_full": 976892.0,
+    "buy_no_cart": 507474.0,
+    "med_view_cart_s": 38.0,
+    "med_cart_buy_s": 91.0,
+    "ordered_vs_loose_gap_pct": 0.35027677810729396
+  },
+  "journeys": {
+    "purchased_pairs": 1256878.0,
+    "multi_session_pairs": 614461.0,
+    "median_hours_to_buy": 0.0,
+    "p90_hours_to_buy": 104.0,
+    "pct_purchases_spanning_sessions": 0.48887879332759426
+  },
+  "categories": [
+    {
+      "category_l1": "electronics",
+      "session_product_pairs": 23324138,
+      "view_to_cart_rate": 0.05866244782475078,
+      "cart_to_purchase_rate": 0.5953872351999696,
+      "view_to_purchase_rate": 0.034926872620440835
+    },
+    {
+      "category_l1": "medicine",
+      "session_product_pairs": 18346,
+      "view_to_cart_rate": 0.061838804667902716,
+      "cart_to_purchase_rate": 0.5511463844797179,
+      "view_to_purchase_rate": 0.034082233613262077
+    },
+    {
+      "category_l1": "stationery",
+      "session_product_pairs": 11993,
+      "view_to_cart_rate": 0.04479105847026441,
+      "cart_to_purchase_rate": 0.5754189944134078,
+      "view_to_purchase_rate": 0.025773625823671698
+    },
+    {
+      "category_l1": "appliances",
+      "session_product_pairs": 7504309,
+      "view_to_cart_rate": 0.03808379335544887,
+      "cart_to_purchase_rate": 0.5684732546582112,
+      "view_to_purchase_rate": 0.021649617958502777
+    },
+    {
+      "category_l1": "unknown",
+      "session_product_pairs": 23289819,
+      "view_to_cart_rate": 0.026847778677050033,
+      "cart_to_purchase_rate": 0.6041263793652241,
+      "view_to_purchase_rate": 0.0162194513261651
+    },
+    {
+      "category_l1": "auto",
+      "session_product_pairs": 1340823,
+      "view_to_cart_rate": 0.023175809437708764,
+      "cart_to_purchase_rate": 0.6406501448342452,
+      "view_to_purchase_rate": 0.014847585672918988
+    },
+    {
+      "category_l1": "computers",
+      "session_product_pairs": 3858777,
+      "view_to_cart_rate": 0.02544253722465265,
+      "cart_to_purchase_rate": 0.5768204229656493,
+      "view_to_purchase_rate": 0.014675775083243418
+    },
+    {
+      "category_l1": "construction",
+      "session_product_pairs": 1069370,
+      "view_to_cart_rate": 0.027221236024623972,
+      "cart_to_purchase_rate": 0.5291187081257516,
+      "view_to_purchase_rate": 0.014403265238935205
+    },
+    {
+      "category_l1": "kids",
+      "session_product_pairs": 895718,
+      "view_to_cart_rate": 0.017648930646971143,
+      "cart_to_purchase_rate": 0.6825457075978997,
+      "view_to_purchase_rate": 0.012046201856783177
+    },
+    {
+      "category_l1": "sport",
+      "session_product_pairs": 272468,
+      "view_to_cart_rate": 0.017210560508572247,
+      "cart_to_purchase_rate": 0.5335892514395394,
+      "view_to_purchase_rate": 0.009183370098623963
+    },
+    {
+      "category_l1": "furniture",
+      "session_product_pairs": 2274582,
+      "view_to_cart_rate": 0.01326813216865833,
+      "cart_to_purchase_rate": 0.6089405838883918,
+      "view_to_purchase_rate": 0.008079504149891158
+    },
+    {
+      "category_l1": "accessories",
+      "session_product_pairs": 486203,
+      "view_to_cart_rate": 0.012034761145677997,
+      "cart_to_purchase_rate": 0.6055375149547086,
+      "view_to_purchase_rate": 0.007287499357227336
+    },
+    {
+      "category_l1": "country_yard",
+      "session_product_pairs": 19712,
+      "view_to_cart_rate": 0.013140537798072045,
+      "cart_to_purchase_rate": 0.4980694980694981,
+      "view_to_purchase_rate": 0.0065449010654490105
+    },
+    {
+      "category_l1": "apparel",
+      "session_product_pairs": 3641277,
+      "view_to_cart_rate": 0.010562678207431665,
+      "cart_to_purchase_rate": 0.5439417576703068,
+      "view_to_purchase_rate": 0.005745481749856226
+    }
+  ],
+  "retention": [
+    {
+      "week_offset": 0,
+      "retained": 4088530.0,
+      "base": 4088530.0,
+      "rate": 1.0,
+      "cohorts_contributing": 7
+    },
+    {
+      "week_offset": 1,
+      "retained": 814685.0,
+      "base": 3537147.0,
+      "rate": 0.23032263007446396,
+      "cohorts_contributing": 6
+    },
+    {
+      "week_offset": 2,
+      "retained": 568827.0,
+      "base": 2951595.0,
+      "rate": 0.1927185132106539,
+      "cohorts_contributing": 5
+    },
+    {
+      "week_offset": 3,
+      "retained": 455811.0,
+      "base": 2382696.0,
+      "rate": 0.19130052679821513,
+      "cohorts_contributing": 4
+    },
+    {
+      "week_offset": 4,
+      "retained": 398936.0,
+      "base": 1919841.0,
+      "rate": 0.20779637480395513,
+      "cohorts_contributing": 3
+    },
+    {
+      "week_offset": 5,
+      "retained": 296431.0,
+      "base": 1371815.0,
+      "rate": 0.21608671723227987,
+      "cohorts_contributing": 2
+    },
+    {
+      "week_offset": 6,
+      "retained": 140383.0,
+      "base": 754122.0,
+      "rate": 0.18615422968697373,
+      "cohorts_contributing": 1
+    }
+  ],
+  "blackfriday": [
+    {
+      "is_blackfriday_window": false,
+      "sessions": 16852474,
+      "users": 4940241,
+      "cvr": 0.06923209019637117,
+      "gmv": 459114667.8999721,
+      "gmv_per_conv_session": 393.504821929948
+    },
+    {
+      "is_blackfriday_window": true,
+      "sessions": 1903580,
+      "users": 1136517,
+      "cvr": 0.06501224009497894,
+      "gmv": 46011625.5400002,
+      "gmv_per_conv_session": 371.79308914315425
+    }
+  ],
+  "new_vs_returning": [
+    {
+      "is_first_session": false,
+      "sessions": 13439405,
+      "cvr": 0.07584308977964427,
+      "events": 6.373366380431277
+    },
+    {
+      "is_first_session": true,
+      "sessions": 5316649,
+      "cvr": 0.05100995006441087,
+      "events": 4.542765189125706
+    }
+  ],
+  "insights": [
+    {
+      "headline": "The ordered funnel is materially smaller than the funnel most dashboards show",
+      "number": "35.0%",
+      "detail": "Counting a session as 'converted' whenever it contains a view, a cart and a purchase \u2014 regardless of whether they were the same product in that order \u2014 overstates completed funnels by 35.0% relative to requiring view\u2192cart\u2192purchase on the same product. The loose definition credits the funnel for a purchase of something the user arrived intending to buy.",
+      "so_what": "Report the ordered rate as the funnel metric; keep the loose rate only as a traffic-quality diagnostic."
+    },
+    {
+      "headline": "Purchase journeys are not contained in one session",
+      "number": "48.9%",
+      "detail": "48.9% of purchased user-product pairs were first viewed in an *earlier* session, with a median of 0.0 hours and a p90 of 104.0 hours between first view and purchase.",
+      "so_what": "Session-scoped conversion structurally understates the funnel, and any experiment measuring only same-session conversion will under-detect real effects. It also sets the minimum sensible experiment duration: shorter than the p90 view-to-purchase lag and you truncate the outcome you are measuring."
+    },
+    {
+      "headline": "The aggregate funnel is an average of very different businesses",
+      "number": "6.1x",
+      "detail": "View\u2192purchase runs at 3.49% in 'electronics' versus 0.57% in 'apparel' \u2014 a 6.1x spread.",
+      "so_what": "A single site-wide conversion target is the wrong goal; the metric tree segments by category, and experiments should pre-register category as a planned cut rather than discovering it afterwards."
+    }
+  ]
+}

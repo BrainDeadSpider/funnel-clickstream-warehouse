@@ -1,0 +1,78 @@
+# FUNNEL — single source of truth for every threshold, date and knob.
+# Rule: if a number appears in SQL, Python or the memo, it comes from here.
+# Interviewers ask "why 30 minutes?" — the answer lives in docs/sessionization_decision.md
+# and the number lives here, once.
+
+duckdb:
+  # Engine tuning. These matter enormously at 110M rows and not at all on
+  # synthetic data, which is why they are explicit rather than left to defaults.
+  # DuckDB's default limit is 80% of AVAILABLE ram, which on a 16GB laptop
+  # already running a browser is whatever is left — unpredictable and usually
+  # too much. Set it deliberately and let it spill to disk instead.
+  memory_limit: '8GB'      # 16GB machine: 8GB. 32GB: 16GB. Lower if you still OOM.
+  threads: 4               # each thread holds its own sort buffers; lower this before lowering memory
+  # Sessionization sorts the whole event table. Splitting it into N hash buckets
+  # of users bounds the peak working set: sessions never span users, so bucketing
+  # by user_id is exact, not an approximation. 1 = no bucketing.
+  sessionize_buckets: 4
+
+paths:
+  db: data/funnel.duckdb
+  raw_dir: data/raw            # drop 2019-Oct.csv / 2019-Nov.csv here
+  results: results
+  figures: results/figures
+  docs: docs
+
+data:
+  # Set to 'real' once the Kaggle CSVs are in data/raw. 'synthetic' runs today,
+  # with the identical schema, so the pipeline is debugged before the download lands.
+  mode: real
+  synthetic_events: 3000000
+  synthetic_seed: 20260811
+  # Observation window. Real REES46 multi-category store: 2019-10-01 .. 2019-11-30
+  window_start: '2019-10-01'
+  window_end: '2019-11-30'
+
+sessionization:
+  # Chosen from the empirical inter-event gap distribution (see docs/sessionization_decision.md),
+  # cross-checked against the GA/industry 30-minute convention.
+  inactivity_minutes: 30
+  # Thresholds compared in the sensitivity table. If headline metrics move <1 pt
+  # across these, the choice is not load-bearing and we say so out loud.
+  sensitivity_minutes: [10, 15, 30, 45, 60, 120]
+
+cohorts:
+  grain: week
+  # Only report a cohort/offset cell if every user in the cohort had a full
+  # opportunity to be observed at that offset. Otherwise the triangle lies.
+  truncation_safe: true
+
+experiment:
+  # Pre-period vs experiment period for CUPED and for the pre-registration.
+  pre_period_start: '2019-10-01'
+  pre_period_end: '2019-10-31'
+  exp_period_start: '2019-11-01'
+  exp_period_end: '2019-11-30'
+  # Nov 29 2019 = Black Friday. Flagged everywhere; excluded from some analyses on purpose.
+  blackfriday_start: '2019-11-25'
+  blackfriday_end: '2019-12-02'
+  randomization_unit: user_id  # not session — see docs/experiment_preregistration.md
+  alpha: 0.05
+  power: 0.80
+  aa_replications: 1000
+  aa_seed: 424242
+  injected_lifts: [0.0, 0.01, 0.02, 0.05, 0.10]   # relative lift, for power validation
+
+ml:
+  # Early-session prediction. The cutoff IS the product decision: a model that
+  # needs the whole session to predict the session is useless at serve time.
+  cutoff_max_events: 5
+  cutoff_max_minutes: 3
+  min_events_before_cutoff: 2
+  # Temporal split — never random. Test window deliberately contains Black Friday.
+  train_end: '2019-11-10'
+  valid_end: '2019-11-17'
+  # test = valid_end .. window_end
+  calibration_method: isotonic
+  positive_label: purchase_after_cutoff
+  target_top_k_pct: [1, 5, 10, 20]   # lift-table decision points

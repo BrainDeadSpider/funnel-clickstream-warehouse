@@ -1,0 +1,183 @@
+{
+  "n_features": 32,
+  "categorical": [
+    "f_first_category_l1"
+  ],
+  "splits": {
+    "train": {
+      "n": 6257467,
+      "positives": 366463,
+      "base_rate": 0.058564112283772334,
+      "start": "2019-10-01 00:00:00",
+      "end": "2019-11-09 23:59:55"
+    },
+    "valid": {
+      "n": 2090830,
+      "positives": 79246,
+      "base_rate": 0.037901694542358776,
+      "start": "2019-11-10 00:00:09",
+      "end": "2019-11-16 23:59:56"
+    },
+    "test": {
+      "n": 2889716,
+      "positives": 223164,
+      "base_rate": 0.07722696624858637,
+      "start": "2019-11-17 00:00:01",
+      "end": "2019-11-30 23:59:46"
+    }
+  },
+  "heuristic": {
+    "p_if_cart": 0.3499687555187263,
+    "p_if_no_cart": 0.04417463313441271
+  },
+  "models": {
+    "base_rate": {
+      "kind": "constant prior",
+      "train_seconds": 0.0
+    },
+    "rule_has_cart": {
+      "kind": "single-rule heuristic",
+      "p_if_cart": 0.3499687555187263,
+      "p_if_no_cart": 0.04417463313441271,
+      "train_seconds": 0.0
+    },
+    "logistic": {
+      "kind": "L2 logistic regression",
+      "train_seconds": 97.45734190940857
+    },
+    "xgboost": {
+      "kind": "XGBoost",
+      "best_iteration": 208,
+      "train_seconds": 311.8052272796631,
+      "n_features": 32
+    },
+    "logistic_calibrated": {
+      "kind": "logistic + isotonic (fitted on valid)",
+      "train_seconds": 0.0
+    },
+    "xgboost_calibrated": {
+      "kind": "xgboost + isotonic (fitted on valid)",
+      "train_seconds": 0.0
+    },
+    "xgb_no_cart_feature": {
+      "kind": "XGBoost",
+      "best_iteration": 163,
+      "train_seconds": 264.43773341178894,
+      "n_features": 31
+    },
+    "xgb_no_user_history": {
+      "kind": "XGBoost",
+      "best_iteration": 284,
+      "train_seconds": 375.75823187828064,
+      "n_features": 26
+    },
+    "xgb_in_session_only": {
+      "kind": "XGBoost",
+      "best_iteration": 162,
+      "train_seconds": 253.78096199035645,
+      "n_features": 25
+    }
+  },
+  "top_importance": [
+    {
+      "feature": "f_has_cart",
+      "gain": 4599.42041015625
+    },
+    {
+      "feature": "f_n_carts",
+      "gain": 3856.800537109375
+    },
+    {
+      "feature": "f_prior_conversion_rate",
+      "gain": 1058.3790283203125
+    },
+    {
+      "feature": "f_n_categories",
+      "gain": 333.5310363769531
+    },
+    {
+      "feature": "f_n_events",
+      "gain": 287.82257080078125
+    },
+    {
+      "feature": "f_prior_gmv",
+      "gain": 283.5397033691406
+    },
+    {
+      "feature": "f_span_seconds",
+      "gain": 219.1402130126953
+    },
+    {
+      "feature": "f_std_price",
+      "gain": 199.1428680419922
+    },
+    {
+      "feature": "f_product_diversity",
+      "gain": 173.4608154296875
+    },
+    {
+      "feature": "f_n_views",
+      "gain": 154.08428955078125
+    },
+    {
+      "feature": "f_hour",
+      "gain": 127.15380859375
+    },
+    {
+      "feature": "f_prior_sessions",
+      "gain": 89.0663070678711
+    },
+    {
+      "feature": "f_prior_purchases",
+      "gain": 82.76667785644531
+    },
+    {
+      "feature": "f_max_price",
+      "gain": 80.99213409423828
+    },
+    {
+      "feature": "f_seconds_since_prev_session",
+      "gain": 80.0062484741211
+    },
+    {
+      "feature": "f_max_price_vs_category_p90",
+      "gain": 68.07869720458984
+    },
+    {
+      "feature": "f_mean_gap_seconds",
+      "gain": 63.969764709472656
+    },
+    {
+      "feature": "f_first_category_l1",
+      "gain": 57.91093444824219
+    },
+    {
+      "feature": "f_n_missing_brand",
+      "gain": 46.42120361328125
+    },
+    {
+      "feature": "f_prior_converted_sessions",
+      "gain": 35.40182876586914
+    },
+    {
+      "feature": "f_min_price",
+      "gain": 34.394126892089844
+    },
+    {
+      "feature": "f_mean_price",
+      "gain": 33.7133674621582
+    },
+    {
+      "feature": "f_n_brands",
+      "gain": 29.34228515625
+    },
+    {
+      "feature": "f_n_missing_category",
+      "gain": 29.053442001342773
+    },
+    {
+      "feature": "f_is_first_session",
+      "gain": 27.908353805541992
+    }
+  ]
+}

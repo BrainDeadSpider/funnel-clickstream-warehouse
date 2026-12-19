@@ -1,0 +1,57 @@
+name: 'funnel'
+version: '1.0.0'
+config-version: 2
+profile: 'funnel'
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+# Every var is injected from config.yml as an environment variable by
+# pipeline/s03_dbt_build.py. env_var rather than --vars on the command line:
+# Windows re-parses quotes in the command string, which mangles inline JSON.
+# The defaults below only apply if you run bare `dbt` yourself.
+vars:
+  window_start: "{{ env_var('FUNNEL_WINDOW_START', '2019-10-01') }}"
+  window_end: "{{ env_var('FUNNEL_WINDOW_END', '2019-11-30') }}"
+  inactivity_seconds: "{{ env_var('FUNNEL_INACTIVITY_SECONDS', '1800') | int }}"
+  ml_cutoff_events: "{{ env_var('FUNNEL_ML_CUTOFF_EVENTS', '5') | int }}"
+  ml_cutoff_minutes: "{{ env_var('FUNNEL_ML_CUTOFF_MINUTES', '3') | int }}"
+  ml_min_events: "{{ env_var('FUNNEL_ML_MIN_EVENTS', '2') | int }}"
+  ml_train_end: "{{ env_var('FUNNEL_ML_TRAIN_END', '2019-11-10') }}"
+  ml_valid_end: "{{ env_var('FUNNEL_ML_VALID_END', '2019-11-17') }}"
+  bf_start: "{{ env_var('FUNNEL_BF_START', '2019-11-25') }}"
+  bf_end: "{{ env_var('FUNNEL_BF_END', '2019-12-02') }}"
+  pre_period_start: "{{ env_var('FUNNEL_PRE_START', '2019-10-01') }}"
+  pre_period_end: "{{ env_var('FUNNEL_PRE_END', '2019-10-31') }}"
+  exp_period_start: "{{ env_var('FUNNEL_EXP_START', '2019-11-01') }}"
+  exp_period_end: "{{ env_var('FUNNEL_EXP_END', '2019-11-30') }}"
+  sessionize_buckets: "{{ env_var('FUNNEL_BUCKETS', '4') | int }}"
+
+# Applied to every model, in the session that actually runs it. This is the
+# belt to profiles.yml's braces: the adapter's `settings:` block was observed to
+# be ignored, and an unbounded DuckDB will happily consume 80% of whatever RAM
+# happens to be free and then die mid-build.
+#   - memory_limit: deliberate ceiling, not a guess at what's free
+#   - preserve_insertion_order: false lets DuckDB stream instead of buffering output order
+# temp_directory is left at its default (<database>.tmp): DuckDB cannot change it
+# after a spill has already happened, and the default location is correct.
+on-run-start:
+  - "SET memory_limit='{{ env_var('FUNNEL_MEM', '8GB') }}'"
+  - "SET threads={{ env_var('FUNNEL_THREADS', '4') }}"
+  - "SET preserve_insertion_order=false"
+
+models:
+  funnel:
+    +pre-hook:
+      - "SET memory_limit='{{ env_var('FUNNEL_MEM', '8GB') }}'"
+      - "SET preserve_insertion_order=false"
+
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table

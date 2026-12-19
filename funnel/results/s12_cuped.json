@@ -1,0 +1,51 @@
+{
+  "n_users": 3696097,
+  "outcome_variance": 0.06295225255362762,
+  "single_covariate": [
+    {
+      "covariate": "pre_linearised_cvr",
+      "theta": 0.5482302761747235,
+      "corr_with_outcome": 0.39908922475271696,
+      "variance_reduction": 0.159272209313703,
+      "sample_size_multiplier": 0.840727790686297
+    },
+    {
+      "covariate": "pre_converting_sessions",
+      "theta": 0.1307477608315579,
+      "corr_with_outcome": 0.3710876900370932,
+      "variance_reduction": 0.1377060736970549,
+      "sample_size_multiplier": 0.8622939263029451
+    },
+    {
+      "covariate": "pre_gmv",
+      "theta": 0.0001115806714985557,
+      "corr_with_outcome": 0.26540489196907985,
+      "variance_reduction": 0.07043975668115332,
+      "sample_size_multiplier": 0.9295602433188467
+    },
+    {
+      "covariate": "pre_sessions",
+      "theta": 0.0021169738689800874,
+      "corr_with_outcome": 0.027494930695587724,
+      "variance_reduction": 0.0007559712139550978,
+      "sample_size_multiplier": 0.9992440287860449
+    },
+    {
+      "covariate": "pre_views",
+      "theta": 1.5804834497980717e-05,
+      "corr_with_outcome": 0.0017484879399646402,
+      "variance_reduction": 3.057210076207184e-06,
+      "sample_size_multiplier": 0.9999969427899238
+    }
+  ],
+  "best_covariate": "pre_linearised_cvr",
+  "best_single_reduction": 0.159272209313703,
+  "multivariate_reduction": 0.16088414890235747,
+  "share_units_without_pre_period": 0.6207518363289708,
+  "reduction_returning_users_only": 0.22991084841544385,
+  "aa_fpr_plain": 0.055,
+  "aa_fpr_cuped": 0.04666666666666667,
+  "mde_multiplier_after_cuped": 0.9160326692305479,
+  "example_days_for_2pct_lift_before": 5.138056588810815,
+  "example_days_for_2pct_lift_after": 4.311424727507837
+}

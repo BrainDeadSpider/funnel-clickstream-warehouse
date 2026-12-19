@@ -1,0 +1,58 @@
+{
+  "alpha": 0.05,
+  "reps_per_lift": 250,
+  "session_cvr": 0.0645969859016213,
+  "results": [
+    {
+      "relative_lift": 0.0,
+      "true_absolute_lift_pp": 0.0,
+      "mean_estimated_lift_pp": 0.0006718226856071985,
+      "bias_pp": 0.0006718226856071985,
+      "power_delta": 0.036,
+      "power_cuped": 0.036,
+      "rejection_naive": 0.28,
+      "theoretical_power_delta": 0.050000000000000024
+    },
+    {
+      "relative_lift": 0.01,
+      "true_absolute_lift_pp": 0.0645969859016213,
+      "mean_estimated_lift_pp": 0.06259264596787976,
+      "bias_pp": -0.0020043399337415363,
+      "power_delta": 0.696,
+      "power_cuped": 0.736,
+      "rejection_naive": 0.912,
+      "theoretical_power_delta": 0.6966871156176438
+    },
+    {
+      "relative_lift": 0.02,
+      "true_absolute_lift_pp": 0.1291939718032426,
+      "mean_estimated_lift_pp": 0.125410910193363,
+      "bias_pp": -0.0037830616098795955,
+      "power_delta": 1.0,
+      "power_cuped": 1.0,
+      "rejection_naive": 1.0,
+      "theoretical_power_delta": 0.9986038765627315
+    },
+    {
+      "relative_lift": 0.05,
+      "true_absolute_lift_pp": 0.32298492950810653,
+      "mean_estimated_lift_pp": 0.3247245898660024,
+      "bias_pp": 0.0017396603578958558,
+      "power_delta": 1.0,
+      "power_cuped": 1.0,
+      "rejection_naive": 1.0,
+      "theoretical_power_delta": 1.0
+    },
+    {
+      "relative_lift": 0.1,
+      "true_absolute_lift_pp": 0.6459698590162131,
+      "mean_estimated_lift_pp": 0.6475327237634437,
+      "bias_pp": 0.0015628647472306634,
+      "power_delta": 1.0,
+      "power_cuped": 1.0,
+      "rejection_naive": 1.0,
+      "theoretical_power_delta": 1.0
+    }
+  ],
+  "max_abs_bias_pp": 0.0037830616098795955
+}

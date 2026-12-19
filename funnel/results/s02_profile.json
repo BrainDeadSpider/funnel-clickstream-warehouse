@@ -1,0 +1,110 @@
+{
+  "overall": {
+    "rows": 109950743,
+    "users": 5316649,
+    "products": 206876,
+    "categories": 691,
+    "brands": 4303,
+    "vendor_sessions": 23016650,
+    "min_time": "2019-10-01 00:00:00",
+    "max_time": "2019-11-30 23:59:59"
+  },
+  "null_rates": {
+    "pct_null_category_code": 0.32208768248159997,
+    "pct_null_brand": 0.1394373751526172,
+    "pct_null_vendor_session": 1.0913978089261297e-07,
+    "pct_zero_price": 0.0023352366068140167,
+    "pct_negative_price": 0.0
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 144225.0,
+    "pct": 0.0013117237416030922
+  },
+  "event_mix": [
+    {
+      "event_type": "view",
+      "n": 104335509,
+      "share": 0.9489295492982708
+    },
+    {
+      "event_type": "cart",
+      "n": 3955446,
+      "share": 0.035974709147713536
+    },
+    {
+      "event_type": "purchase",
+      "n": 1659788,
+      "share": 0.015095741554015692
+    }
+  ],
+  "vendor_session_quality": {
+    "vendor_sessions": 23016650.0,
+    "pct_with_gap_over_30min": 0.02775436831816242,
+    "pct_with_gap_over_60min": 0.014589716883923779,
+    "max_internal_gap_hours": 1375.4691666666668,
+    "median_events": 2.0
+  },
+  "vendor_sessions_spanning_multiple_users": 939,
+  "peak_day": {
+    "date": "2019-11-16 00:00:00",
+    "events": 6502957,
+    "vs_median_day": 4.22
+  },
+  "median_daily_events": 1542225.0,
+  "user_activity_events": {
+    "p50": 5.0,
+    "p90": 51.0,
+    "p99": 225.0,
+    "max_events": 22929.0
+  },
+  "top_categories": [
+    {
+      "l1": "electronics",
+      "n": 40141709
+    },
+    {
+      "l1": "(null)",
+      "n": 35413780
+    },
+    {
+      "l1": "appliances",
+      "n": 13457119
+    },
+    {
+      "l1": "computers",
+      "n": 6505575
+    },
+    {
+      "l1": "apparel",
+      "n": 4554025
+    },
+    {
+      "l1": "furniture",
+      "n": 3358989
+    },
+    {
+      "l1": "auto",
+      "n": 2227274
+    },
+    {
+      "l1": "construction",
+      "n": 1822989
+    },
+    {
+      "l1": "kids",
+      "n": 1327003
+    },
+    {
+      "l1": "accessories",
+      "n": 628276
+    },
+    {
+      "l1": "sport",
+      "n": 424610
+    },
+    {
+      "l1": "medicine",
+      "n": 37188
+    }
+  ]
+}
